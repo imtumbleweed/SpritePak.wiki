@@ -1,4 +1,4 @@
-Game Painter is the Photoshop of game making software.
+**Game Painter** is the Photoshop of game making software.
 
 It's completely free, forever... or at least until the second coming.
 
